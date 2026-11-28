@@ -11,6 +11,7 @@ return {
             ".luarc.json",
             ".prettierrc",
             ".ready-tmux",
+            ".ready-rex",
             ".stylua.toml",
             "Dockerfile",
             "README*",
@@ -723,6 +724,10 @@ return {
     ["flake.nix"] = {
         files = { "flake%.lock" },
         pattern = "flake%.nix$",
+    },
+    ["justfile"] = {
+        files = { "*%.just" },
+        pattern = "^[Jj]ustfile$",
     },
     ["gatsby-config.*"] = {
         files = {
